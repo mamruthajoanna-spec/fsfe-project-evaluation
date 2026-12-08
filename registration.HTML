@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registration Form</title>
+    </head>
+
+    <body bgcolor="lightpink">
+        <h2 align="center"><i>Student Registration Form</i></h2>
+
+    <form align="center">
+        <label>Name:</label>
+        <input type="text" name="sname">
+        <br><br> 
+
+        <label>Email:</label>
+        <input type="email" required name="semail">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" required name="spassword">
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="sage">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="sgender" value="male">
+        <label>Male</label>
+        <input type="radio" name="sgender" value="female">
+        <label>Female</label>
+        <br><br>
+
+        <label>Skills:</label>
+        <input type="checkbox" name="sskills" value="Python">
+        <label>Python</label>
+        <input type="checkbox" name="sskills" value="Java">
+        <label>Java</label>
+        <input type="checkbox" name="sskills" value="C++">
+        <label>C++</label>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="sdob">
+        <br><br>
+        
+        <label>Department:</label>
+        <select name="sdepartment">
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label>
+        <input type="text" placeholder="Enter your address" name="saddress" >
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+    </body>
+</html>
